@@ -4,7 +4,7 @@
 
 
 <p align="center">
-  👋 Hi! I'm Kevin — a physicist by mindset, a developer by passion. I love breaking down complexity into clear, intuitive code.
+  👋 Hi! I'm Philipp — a physicist by mindset, a developer by passion. I love breaking down complexity into clear, intuitive code.
   <br /><br />
   As Head of Mentoring and Content at the Developer Akademie, I support learners not only through guidance, but by crafting hands-on learning material that turns theory into practical skill.
   <br /><br />
