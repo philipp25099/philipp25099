@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/header.svg" alt="Header" width="100%" />
+  <img src="./assets/header.sg" alt="Header" width="100%" />
 </p>
 
 
